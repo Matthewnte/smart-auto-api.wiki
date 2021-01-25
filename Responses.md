@@ -1,7 +1,12 @@
-# Success Response
+## Content-Type
+
+1. application/json: All responses will be in JSON data format.
 
 ## Response Body
 
+### Success
+
+```
 {
   "status": "success",
   "msg": STR,
@@ -10,27 +15,34 @@
     "content": "{{CONTENT_DATA}}"
   }
 }
+```
 
-### response.json.data.type
+#### response.json.data.type
 
 - object
 - array
 - string
 - number
 
-# Error Response
+### Error
 
+```
 {
   "status": "error",
-  "err": {},
+  "err": {
+    ...
+  },
   "errors": [
-    {},
+    {
+      ...
+    },
   ]
 }
+```
 
-# Response Status
+## Response Status
 
-## HTTP
+### HTTP
 
 | Codes | Interpretation | Meaning
 | :---: | -------------- | -------
