@@ -30,10 +30,12 @@
 {
   "status": "error",
   "err": {
+    msg: STR,
     ...
   },
   "errors": [
     {
+      msg: STR,
       ...
     },
   ]
