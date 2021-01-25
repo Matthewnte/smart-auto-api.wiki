@@ -1,0 +1,41 @@
+# Success Response
+
+## Response Body
+
+{
+  "status": "success",
+  "msg": STR,
+  "data": {
+    "type": "{{DATA_TYPE}}",
+    "content": "{{CONTENT_DATA}}"
+  }
+}
+
+### response.json.data.type
+
+- object
+- array
+- string
+- number
+
+# Error Response
+
+{
+  "status": "error",
+  "err": {},
+  "errors": [
+    {},
+  ]
+}
+
+# Response Status
+
+## HTTP
+
+| Codes | Interpretation | Meaning
+| :---: | -------------- | -------
+| 200   | success          | Successful transaction
+| 400   | generic user error | Non-auth related user error
+| 401   | unauthenticated  | Unknown/unacceptable user credentials
+| 403   | unauthorized     | Unauthorized user access
+| 500   | system error     | Error caused due to internal workings of the system, not necessarily because of the user input
